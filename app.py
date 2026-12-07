@@ -8,7 +8,7 @@ import numpy as np
 import streamlit as st
 import torch
 from PIL import Image
-from transformers import CLIPModel, CLIPProcessor
+from transformers import AutoModel, AutoProcessor
 
 
 

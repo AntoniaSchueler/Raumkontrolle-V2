@@ -672,3 +672,6 @@ def main():
     st.markdown("---")
     show_daily_overview()
     st.caption("Raumkontrolle · Speicherung der Tageskontrolle ohne Namen")
+
+if __name__ == "__main__":
+    main()

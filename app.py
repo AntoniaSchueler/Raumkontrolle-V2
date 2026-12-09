@@ -22,14 +22,14 @@ TIMEZONE = ZoneInfo("Europe/Berlin")
 DATA_DIR = BASE_DIR / "data"
 DATABASE = DATA_DIR / "raumkontrolle.db"
 
-ROOMS = ("Raum 174", "Raum 204")
+ROOMS = ("Raum 175", "Raum 204")
 
 HF_MODEL_ID = "openai/clip-vit-base-patch32"
 
 # Diese Beschreibungen muessen an sichtbare Merkmale der echten Raeume angepasst werden.
-# CLIP kann die Raumnummer 174/204 nicht allein aus einer Zahl im Raumfoto erkennen.
+# CLIP kann die Raumnummer 175/204 nicht allein aus einer Zahl im Raumfoto erkennen.
 ROOM_PROMPTS = {
-    "Raum 174": "a photo of a classroom with [sichtbare Merkmale von Raum 174]",
+    "Raum 175": "a photo of a classroom with [sichtbare Merkmale von Raum 175]",
     "Raum 204": "a photo of a classroom with [sichtbare Merkmale von Raum 204]",
 }
 CHAIR_PROMPTS = {

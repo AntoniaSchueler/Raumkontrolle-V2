@@ -280,9 +280,8 @@ def show_header():
 
 @st.cache_resource(show_spinner="Hugging-Face-Modell wird geladen ...")
 def load_hf_model():
-    # AutoModel liest die Modellkonfiguration und lädt das passende CLIP-Modell.
-    processor = AutoProcessor.from_pretrained(HF_MODEL_ID)
-    model = AutoModel.from_pretrained(HF_MODEL_ID)
+    processor = CLIPProcessor.from_pretrained(HF_MODEL_ID)
+    model = CLIPModel.from_pretrained(HF_MODEL_ID)
     model.eval()
     return model, processor
 
